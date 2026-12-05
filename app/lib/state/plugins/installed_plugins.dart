@@ -391,7 +391,6 @@ class InstalledPluginsController extends AsyncNotifier<List<PluginBundle>?> {
         }
         state = AsyncData(_visible(bundles));
         cache.finishRefresh(ReadListKind.plugins, activity);
-        _counted(bundles);
       }
     } on Object catch (error, stack) {
       if (r.mounted && seq == _loadSeq && identical(client, _client)) {
