@@ -137,6 +137,9 @@ jobs:
           VERSION_NAME: ${{ inputs.version }}
         run: |
           set -euo pipefail
+          # runtime/tawcroot/build.py takes ANDROID_NDK_HOME when it is set, and
+          # the runner's default points at another NDK version than the pinned one.
+          export ANDROID_NDK_HOME="$ANDROID_HOME/ndk/$(python3 -c 'import json; print(json.load(open("runtime/tawcroot/source.json"))["ndkVersion"])')"
           if [ -n "$VERSION_NAME" ]; then
             tooling/build-apk.sh --no-companion --no-star --build-name "$VERSION_NAME"
           else
