@@ -67,11 +67,12 @@ jobs:
       - name: Ensure the pinned NDK
         run: |
           set -euo pipefail
-          ndk="$ANDROID_HOME/ndk/28.2.13676358"
+          version=$(python3 -c 'import json; print(json.load(open("runtime/tawcroot/source.json"))["ndkVersion"])')
+          ndk="$ANDROID_HOME/ndk/$version"
           if [ ! -f "$ndk/source.properties" ]; then
-            yes | sdkmanager --install "ndk;28.2.13676358" >/dev/null 2>&1 || true
+            (yes || true) | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "ndk;$version"
           fi
-          [ -f "$ndk/source.properties" ] || { echo "NDK 28.2.13676358 is missing" >&2; exit 1; }
+          [ -f "$ndk/source.properties" ] || { echo "NDK $version is missing" >&2; exit 1; }
 
       - name: Flutter dependencies
         working-directory: app
