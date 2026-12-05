@@ -12012,7 +12012,6 @@
   "searchKwWebCollapse": "工作步骤,收起,折叠,网页版",
   "searchKwWebBusySend": "发送,排队,插话,AI 工作时",
   "searchKwPluginsMarket": "插件市场,安装插件,市场,获取插件",
-  "searchKwUsageStats": "统计,使用统计,匿名,隐私,数据,改进,遥测,分析",
   "searchKwQuickPanel": "左滑,快捷入口,手势,滑动,目录,自定义目录,快捷,常用入口",
   "selfUpdateTransport": "安装路线",
   "selfUpdateSystem": "正常安装（默认）",
@@ -12288,8 +12287,6 @@
   "shellUsageDisclaimerBody": "AI 也会出错。运行命令、改文件或操控手机前请核对关键操作，只给必要权限。在法律允许范围内，软件按现状提供，不影响你依法享有的权利。",
   "shellUsagePrivacyTitle": "隐私说明",
   "shellUsagePrivacyBody": "引擎跑在本机不代表模型离线。云模型、远程主机和第三方插件可能由对应服务处理数据；开启读屏等功能后，相关内容也可能发给当前模型。",
-  "shellUsagePrivacyStats": "匿名统计默认开启，不含对话、文件和账号信息，可在「设置 › 隐私与分享」关闭。",
-  "shellUsagePrivacyAndroid": "关闭匿名统计后，Android 仍会上报基础日活。文字识别与扫码配对使用 Google ML Kit，其 SDK 可能独立向 Google 上报统计，不受本开关控制。",
   "shellSearchChats": "搜索对话",
   "shellCollapseChatList": "收起对话列表",
   "shellExpandChatList": "展开对话列表",
@@ -16549,16 +16546,6 @@
       }
     }
   },
-  "usageStatsTitle": "发送匿名使用统计",
-  "usageStatsSection": "改进 DSH Go",
-  "usageStatsFooter": "仅统计功能次数、token 用量和设备/版本信息，不含对话、角色卡、文件和账号。不影响 Google ML Kit SDK 的统计。",
-  "usageNoticeBody": "不含对话和个人信息，可随时关闭",
-  "usageUpgradeNotice": "新增匿名使用统计，帮我们把 DSH Go 做得更好。\n不含对话和个人信息。",
-  "usageV4Welcome": "按日汇总功能与模型用量，不含对话，可随时关闭。",
-  "usageV4Notice": "按日汇总功能使用、模型用量和崩溃情况，不含对话。",
-  "usageUpgradeLearn": "了解",
-  "usageUpgradeOff": "关闭",
-  "usageStatsAndroidFooter": "上报匿名功能统计（不含对话、文件和账号）。关闭后 Android 仅统计基础日活。",
   "viewArtifactSaved": "已存到 {value}",
   "@viewArtifactSaved": {
     "placeholders": {
