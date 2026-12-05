@@ -21170,9 +21170,6 @@ class L10nEn extends L10n {
   String get searchKwPluginsMarket => 'plugin market,install plugins,marketplace';
 
   @override
-  String get searchKwUsageStats => 'statistics,stats,usage data,analytics,telemetry,anonymous,privacy,data';
-
-  @override
   String get searchKwQuickPanel => 'swipe,left swipe,shortcuts,gesture,quick panel,quick access';
 
   @override
@@ -21668,14 +21665,6 @@ class L10nEn extends L10n {
   @override
   String get shellUsagePrivacyBody =>
       'Running the engine locally doesn’t mean the model is offline. Cloud models, remote hosts, and third-party plugins may send data to those services; features like screen reading may also send screen content to your model.';
-
-  @override
-  String get shellUsagePrivacyStats =>
-      'Anonymous usage stats are on by default and never include chats, files, or account info. Turn them off in Settings › Privacy & Sharing.';
-
-  @override
-  String get shellUsagePrivacyAndroid =>
-      'Android still reports basic daily activity even with anonymous stats off. Text recognition and QR pairing use Google ML Kit, which may send its own metrics to Google regardless of this switch.';
 
   @override
   String get shellSearchChats => 'Search chats';
@@ -28795,38 +28784,6 @@ class L10nEn extends L10n {
   String updateDownloadingPercent(int percent) {
     return 'Downloading $percent%';
   }
-
-  @override
-  String get usageStatsTitle => 'Send anonymous usage stats';
-
-  @override
-  String get usageStatsSection => 'Improve DSH Go';
-
-  @override
-  String get usageStatsFooter =>
-      'Covers only dsh-go feature counts, token usage, and device/version info—no chats, cards, files, or accounts. Does not control Google ML Kit SDK.';
-
-  @override
-  String get usageNoticeBody => 'No chats or personal info.\nTurn off anytime.';
-
-  @override
-  String get usageUpgradeNotice => 'New: anonymous usage stats to help improve DSH Go.\nNo chats or personal info.';
-
-  @override
-  String get usageV4Welcome => 'Daily feature and token summaries. No chats. Turn off anytime.';
-
-  @override
-  String get usageV4Notice => 'Daily summaries of feature usage, token counts, and crashes. No chats.';
-
-  @override
-  String get usageUpgradeLearn => 'Learn more';
-
-  @override
-  String get usageUpgradeOff => 'Turn off';
-
-  @override
-  String get usageStatsAndroidFooter =>
-      'Sends anonymous feature stats (no chats, files, or accounts). When off, Android collects daily active counts only.';
 
   @override
   String viewArtifactSaved(String value) {

@@ -37020,12 +37020,6 @@ abstract class L10n {
   /// **'插件市场,安装插件,市场,获取插件'**
   String get searchKwPluginsMarket;
 
-  /// No description provided for @searchKwUsageStats.
-  ///
-  /// In zh, this message translates to:
-  /// **'统计,使用统计,匿名,隐私,数据,改进,遥测,分析'**
-  String get searchKwUsageStats;
-
   /// No description provided for @searchKwQuickPanel.
   ///
   /// In zh, this message translates to:
@@ -37847,18 +37841,6 @@ abstract class L10n {
   /// In zh, this message translates to:
   /// **'引擎跑在本机不代表模型离线。云模型、远程主机和第三方插件可能由对应服务处理数据；开启读屏等功能后，相关内容也可能发给当前模型。'**
   String get shellUsagePrivacyBody;
-
-  /// No description provided for @shellUsagePrivacyStats.
-  ///
-  /// In zh, this message translates to:
-  /// **'匿名统计默认开启，不含对话、文件和账号信息，可在「设置 › 隐私与分享」关闭。'**
-  String get shellUsagePrivacyStats;
-
-  /// No description provided for @shellUsagePrivacyAndroid.
-  ///
-  /// In zh, this message translates to:
-  /// **'关闭匿名统计后，Android 仍会上报基础日活。文字识别与扫码配对使用 Google ML Kit，其 SDK 可能独立向 Google 上报统计，不受本开关控制。'**
-  String get shellUsagePrivacyAndroid;
 
   /// No description provided for @shellSearchChats.
   ///
@@ -50207,66 +50189,6 @@ abstract class L10n {
   /// In zh, this message translates to:
   /// **'正在下载 {percent}%'**
   String updateDownloadingPercent(int percent);
-
-  /// No description provided for @usageStatsTitle.
-  ///
-  /// In zh, this message translates to:
-  /// **'发送匿名使用统计'**
-  String get usageStatsTitle;
-
-  /// No description provided for @usageStatsSection.
-  ///
-  /// In zh, this message translates to:
-  /// **'改进 DSH Go'**
-  String get usageStatsSection;
-
-  /// No description provided for @usageStatsFooter.
-  ///
-  /// In zh, this message translates to:
-  /// **'仅统计功能次数、token 用量和设备/版本信息，不含对话、角色卡、文件和账号。不影响 Google ML Kit SDK 的统计。'**
-  String get usageStatsFooter;
-
-  /// No description provided for @usageNoticeBody.
-  ///
-  /// In zh, this message translates to:
-  /// **'不含对话和个人信息，可随时关闭'**
-  String get usageNoticeBody;
-
-  /// No description provided for @usageUpgradeNotice.
-  ///
-  /// In zh, this message translates to:
-  /// **'新增匿名使用统计，帮我们把 DSH Go 做得更好。\n不含对话和个人信息。'**
-  String get usageUpgradeNotice;
-
-  /// No description provided for @usageV4Welcome.
-  ///
-  /// In zh, this message translates to:
-  /// **'按日汇总功能与模型用量，不含对话，可随时关闭。'**
-  String get usageV4Welcome;
-
-  /// No description provided for @usageV4Notice.
-  ///
-  /// In zh, this message translates to:
-  /// **'按日汇总功能使用、模型用量和崩溃情况，不含对话。'**
-  String get usageV4Notice;
-
-  /// No description provided for @usageUpgradeLearn.
-  ///
-  /// In zh, this message translates to:
-  /// **'了解'**
-  String get usageUpgradeLearn;
-
-  /// No description provided for @usageUpgradeOff.
-  ///
-  /// In zh, this message translates to:
-  /// **'关闭'**
-  String get usageUpgradeOff;
-
-  /// No description provided for @usageStatsAndroidFooter.
-  ///
-  /// In zh, this message translates to:
-  /// **'上报匿名功能统计（不含对话、文件和账号）。关闭后 Android 仅统计基础日活。'**
-  String get usageStatsAndroidFooter;
 
   /// No description provided for @viewArtifactSaved.
   ///
